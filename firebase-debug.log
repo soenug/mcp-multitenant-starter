@@ -1,0 +1,4 @@
+[debug] [2026-02-14T15:57:40.586Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-14T15:57:40.588Z] > authorizing via signed-in user (michaelsenpatrick@gmail.com)
+[debug] [2026-02-14T15:58:01.058Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-14T15:58:01.060Z] > authorizing via signed-in user (michaelsenpatrick@gmail.com)
